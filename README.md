@@ -3,6 +3,8 @@
 This component can be used for testing Konflux -- specifically on a local setup (e.g.
 when [running on Kind](https://github.com/konflux-ci/konflux-ci?tab=readme-ov-file#konflux-ci)).
 
+**Testing CI Pipeline Integration**
+
 You can fork it and adjust the pipelines so they reference your fork.
 
 To simplify initial local deployments, the pipelines are configured so that images are
